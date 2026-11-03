@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Lab documentation and archive exclusions
+*.docx
+*.pdf
+*.zip
