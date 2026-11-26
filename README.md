@@ -505,6 +505,23 @@ The following table presents the holistic technical synthesis of the models eval
 
 ---
 
+## Android Application
+
+### SmartLibrary — Android Application
+
+The trained TinyML model has been integrated into an Android application called **SmartLibrary**. The application uses live camera input and **EfficientDet-Lite0 INT8** object detection to identify people and determine occupancy status. It also demonstrates automated physical flashlight control based on the detected occupancy state.
+
+The Android implementation includes:
+
+- **Live camera inference** — real-time on-device person detection using the device camera stream.
+- **Person-specific detection** — filters EfficientDet-Lite0 detections to the `person` class only.
+- **Occupancy stabilization** — applies temporal smoothing across consecutive frames to prevent spurious state transitions.
+- **Automatic / manual flashlight control** — the device torch is switched on or off according to the inferred occupancy state, with a manual override available.
+
+> **GitHub Repository:** [SmartLibrary-Visual-Wake-Words](https://github.com/Tejas2913/SmartLibrary-Visual-Wake-Words)
+
+---
+
 ## Experimental Scope and Limitations
 
 ### 1. Simulation vs Bare-Metal Embedded Execution
