@@ -20,10 +20,9 @@ Thumbs.db
 *.pdf
 *.zip
 
-# Images to exclude from this branch
-*.png
-*.jpg
-*.jpeg
+# Images — exclude WhatsApp snapshots but allow the workflow diagram
+WhatsApp Image*.jpg
+WhatsApp Image*.jpeg
 *.gif
 *.bmp
 *.tiff

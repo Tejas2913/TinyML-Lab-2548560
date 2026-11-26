@@ -29,6 +29,8 @@ The computer vision pipeline is built around an optimized **MobileNetV2** backbo
 
 ## System Architecture & Workflow
 
+![TinyML Visual Wake Words Workflow](TinyML%20Visual%20Wake%20Words%20Workflow.png)
+
 The end-to-end edge AI vision pipeline proceeds through data extraction, filtering, model training, post-training optimization, and decision calibration:
 
 ```
@@ -557,6 +559,7 @@ This project successfully establishes a complete, edge-oriented Visual Wake Word
 ```
 ├── 2548560_Tejas_R_M_Lab_7_Visual_Wake_Words.ipynb    # Executed Visual Wake Words Jupyter Notebook
 ├── visual_wake_words_int8.tflite                     # Fully INT8 quantized TFLite model (647,192 B)
+├── TinyML Visual Wake Words Workflow.png             # End-to-end pipeline diagram
 └── README.md                                         # Lab 6 technical documentation and report
 ```
 
