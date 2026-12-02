@@ -1,0 +1,12 @@
+{
+  "labels": [
+    "silence",
+    "unknown",
+    "on",
+    "off"
+  ],
+  "input_scale": 0.1248718872666359,
+  "input_zero_point": -12,
+  "n_frames": 49,
+  "n_mel": 40
+}
