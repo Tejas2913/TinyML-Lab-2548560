@@ -1,0 +1,14 @@
+# Lab 9 - Python dependencies (Colab already provides most of these)
+tensorflow>=2.15            # tf.lite.Interpreter (see note on ai-edge-litert below)
+numpy
+pandas
+matplotlib
+pyserial>=3.5
+tflite                      # reads/repairs model metadata (notebook section 3)
+
+# OpenCV: install ONE of these
+opencv-python-headless>=4.8   # Colab / servers (no GUI windows)
+# opencv-python>=4.8          # local laptop: needed for the preview window in esp32_host_client.py
+
+# Optional fallback interpreter if tf.lite.Interpreter is removed from your TensorFlow:
+# ai-edge-litert

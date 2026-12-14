@@ -1,0 +1,11 @@
+Scene,Description,Ground Truth,Predicted,Person Score,Correct,Observations,Inference (ms),Image File
+1,Person near camera,Person,Person,0.9375,True,,0.719,captures/scene_01.jpg
+2,Person far from camera,Person,Person,0.9375,True,,0.676,captures/scene_02.jpg
+3,Partially visible person,Person,Person,0.9414,True,,0.507,captures/scene_03.jpg
+4,Empty room,No Person,No Person,0.2578,True,,0.486,captures/scene_04.jpg
+5,Photograph of a person (no real person in front of camera),No Person,Person,0.793,False,,0.657,captures/scene_05.jpg
+6,Person in low light,Person,No Person,0.4766,False,,0.665,captures/scene_06.jpg
+7,Multiple people,Person,Person,0.9297,True,,0.583,captures/scene_07.jpg
+8,Person sitting,Person,Person,0.9375,True,,0.613,captures/scene_08.jpg
+9,Furniture / background without a person,No Person,No Person,0.4414,True,,0.735,captures/scene_09.jpg
+10,Empty room under changing lighting,No Person,No Person,0.2773,True,,0.555,captures/scene_10.jpg
